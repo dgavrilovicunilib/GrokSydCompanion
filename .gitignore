@@ -2,12 +2,12 @@
 dist/
 screenshots/
 assets_raw/
-GrokSydCompanion.app/
-ChatGPT Image*.png
-edited-photo.png
-set2k_1.png
-set2k_2.png
-set2k_3.png
-groksyd
+/GrokSydCompanion.app/
+/ChatGPT Image*.png
+/edited-photo.png
+/set2k_1.png
+/set2k_2.png
+/set2k_3.png
+/groksyd
 *.swp
 *~
